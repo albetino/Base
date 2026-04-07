@@ -1,0 +1,346 @@
+Age;Annee_habita;Genre;résidence;Act_principal;Déch_plast;Déch_orga;Déchet_ali;abonnement;dépotoir;dist_dépotoir;parti_net;mode_stock;Traitement ;risq_Malad;risq_Catanaturel;CAP_service ;import_prot_env
+36;1;Feminin;Titirou;Commerce;Oui;Oui;Non;Non;Oui;proche;Oui;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+27;27;Feminin;Titirou;Commerce;Oui;Oui;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+26;27;Feminin;Titirou;Commerce;Oui;Oui;Non;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+38;30;Masculin;Titirou;Sans emploi;Oui;Oui;Oui;Non;Non;aucune;Non;Fosses;Brûlage;Oui;Oui;Non;Très important
+52;52;Masculin;Titirou;Agriculture;Oui;Oui;Non;Non;Non;aucune;Oui;Bacs à ordures;Enterrement;Oui;Non;Non;Très important
+28;15;Feminin;Titirou;Commerce;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+32;3;Masculin;Titirou;Artisanat;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+26;6;Feminin;Ladji farani;Employé;Oui;Oui;Oui;Non;Oui;proche;Non;Fosses;Enterrement;Oui;Oui;Oui;Très important
+45;45;Masculin;Camp adagbe;Artisanat;Non;Oui;Oui;Non;Oui;proche;Non;Tas en plein air;Dépôt_ciel_ouvert;Oui;Non;Non;Très important
+27;15;Feminin;Ladji farani;Commerce;Oui;Oui;Non;Non;Oui;proche;Non;Sacs plastiques;Enterrement;Oui;Non;Non;Peu important
+30;30;Feminin;Medina;Employé;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Non;Non;Très important
+35;35;Feminin;Albarika;Employé;Oui;Oui;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+24;3;Feminin;Titirou;Commerce;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+21;1;Feminin;Titirou;Artisanat;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+18;18;Feminin;Titirou;Etudiant;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+18;18;Masculin;Titirou;Etudiant;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+42;10;Feminin;Titirou;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+40;40;Feminin;Titirou;Commerce;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+31;11;Feminin;Titirou;Artisanat;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+34;20;Feminin;Titirou;Commerce;Oui;Oui;Oui;Non;Oui;proche;Oui;Bacs à ordures;Brûlage;Oui;Non;Non;Très important
+30;15;Feminin;Titirou;Artisanat;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+25;25;Feminin;Titirou;Etudiant;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+52;52;Feminin;Titirou;Commerce;Oui;Non;Non;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+48;48;Feminin;Titirou;Sans emploi;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+43;43;Masculin;Titirou;Commerce;Oui;Non;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+30;20;Feminin;Titirou;Commerce;Oui;Non;Non;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Oui;Non;Très important
+35;35;Masculin;Titirou;Commerce;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+35;35;Feminin;Titirou;Artisanat;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+35;35;Masculin;Titirou;Commerce;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+30;30;Masculin;Albarika;Commerce;Oui;Non;Non;Oui;Oui;proche;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+70;80;Feminin;Albarika;Commerce;Oui;Non;Non;Oui;Oui;loin;Oui;Sacs plastiques;Ramas_prestataire;Oui;Oui;Oui;Très important
+35;35;Masculin;Albarika;Agriculture;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+42;35;Feminin;Albarika;Commerce;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+68;60;Masculin;Albarika;Commerce;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+32;25;Masculin;Albarika;Artisanat;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+40;40;Feminin;Albarika;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+45;45;Feminin;Albarika;Commerce;Oui;Non;Non;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+50;50;Feminin;Albarika;Commerce;Oui;Non;Non;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Oui;Oui;Très important
+40;25;Feminin;Albarika;Sans emploi;Oui;Non;Non;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Non;Très important
+42;15;Masculin;Tourou IV;Employé;Oui;Oui;Oui;Non;Oui;proche;Non;Sacs plastiques;Brûlage;Oui;Non;Oui;Très important
+34;19;Feminin;Tourou IV;Artisanat;Oui;Oui;Oui;Non;Oui;loin;Non;Bacs à ordures;Brûlage;Oui;Non;Oui;Très important
+46;46;Masculin;Tourou IV;Employé;Oui;Oui;Oui;Non;Oui;loin;Non;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+38;25;Masculin;Tourou IV;Sans emploi;Oui;Oui;Oui;Non;Oui;loin;Non;Sacs plastiques;Abando_nature;Oui;Non;Oui;Très important
+48;48;Masculin;Tourou IV;Agriculture;Oui;Oui;Oui;Non;Oui;loin;Oui;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Oui;Très important
+32;4;Feminin;Albarika;Agriculture;Oui;Oui;Oui;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+20;12;Feminin;Albarika;Employé;Oui;Oui;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+35;15;Feminin;Albarika;Commerce;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+34;5;Feminin;Albarika;Commerce;Oui;Oui;Oui;Non;Non;aucune;Non;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+29;5;Masculin;Albarika;Agriculture;Oui;Non;Oui;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+38;16;Feminin;Albarika;Artisanat;Oui;Oui;Oui;Non;Oui;proche;Oui;Bacs à ordures;Brûlage;Non;Oui;Oui;Très important
+23;12;Feminin;Albarika;Commerce;Oui;Oui;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+35;30;Masculin;Amaouignon dekparou;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+36;20;Masculin;Amaouignon dekparou;Agriculture;Oui;Oui;Oui;Non;Non;aucune;Oui;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+40;30;Feminin;Amaouignon dekparou;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Enterrement;Oui;Oui;Oui;Très important
+45;45;Masculin;Alaga;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+39;10;Feminin;Amaouignon dekparou;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+30;20;Feminin;Amaouignon dekparou;Sans emploi;Oui;Oui;Oui;Oui;Non;aucune;Oui;Fosses;Ramas_prestataire;Oui;Oui;Oui;Très important
+60;10;Masculin;Gah Centre;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+46;5;Masculin;Gah Centre;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+45;45;Masculin;Alaga;Sans emploi;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+56;35;Feminin;Alaga;Commerce;Oui;Non;Non;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+50;50;Masculin;Camp adagbe;Artisanat;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+45;45;Masculin;Camp adagbe;Artisanat;Oui;Non;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+45;30;Feminin;Titirou;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+45;45;Feminin;Zongo-zenon;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+32;32;Masculin;Zongo-zenon;Artisanat;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+34;30;Masculin;Zongo-zenon;Agriculture;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+68;68;Masculin;Alaga;Commerce;Oui;Non;Non;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Oui;Oui;Très important
+45;45;Masculin;Alaga;Agriculture;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+50;35;Masculin;Camp adagbe;Commerce;Oui;Non;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+28;28;Masculin;Camp adagbe;Artisanat;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+45;40;Masculin;Camp adagbe;Employé;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+36;10;Masculin;Camp adagbe;Artisanat;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+37;6;Feminin;Guema;Commerce;Oui;Oui;Oui;Non;Oui;proche;Non;Bacs à ordures;Dépôt_ciel_ouvert;Oui;Non;Oui;Très important
+56;56;Masculin;Guema;Agriculture;Oui;Non;Oui;Non;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Non;Non;Oui;Très important
+35;9;Feminin;Guema;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+30;25;Masculin;Camp adagbe;Artisanat;Oui;Non;Non;Non;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+45;40;Feminin;Camp adagbe;Commerce;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+34;34;Masculin;Camp adagbe;Artisanat;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Peu important
+32;30;Feminin;Camp adagbe;Sans emploi;Oui;Non;Non;Oui;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+47;47;Masculin;Camp adagbe;Agriculture;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Non;Très important
+42;3;Masculin;Gah Centre;Commerce;Oui;Non;Non;Oui;Non;aucune;Oui;Tas en plein air;Ramas_prestataire;Oui;Oui;Oui;Très important
+35;30;Masculin;Gah Centre;Commerce;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+54;54;Feminin;Gah Centre;Sans emploi;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Enterrement;Oui;Non;Non;Très important
+59;40;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+27;27;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+65;29;Masculin;Amaouignon dekparou;Artisanat;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+50;50;Feminin;Banikani;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+60;4;Feminin;Banikani;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+58;20;Feminin;Banikani;Sans emploi;Oui;Oui;Non;Non;Non;aucune;Non;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+33;10;Feminin;Banikani;Employé;Oui;Oui;Non;Oui;Non;aucune;Non;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+31;10;Feminin;Banikani;Commerce;Oui;Oui;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+26;8;Feminin;Banikani;Artisanat;Oui;Oui;Non;Non;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Oui;Oui;Très important
+30;5;Masculin;Banikani;Employé;Oui;Oui;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+30;2;Feminin;Banikani;Artisanat;Oui;Oui;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+24;5;Feminin;Banikani;Commerce;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+33;4;Feminin;Banikani;Sans emploi;Oui;Oui;Non;Non;Non;aucune;Non;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+42;10;Feminin;Banikani;Commerce;Oui;Oui;Non;Non;Non;aucune;Non;Tas en plein air;Ramas_prestataire;Oui;Non;Oui;Très important
+25;5;Feminin;Banikani;Sans emploi;Oui;Oui;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+21;11;Masculin;Banikani;Etudiant;Oui;Oui;Oui;Oui;Oui;proche;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+50;25;Feminin;Banikani;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+27;8;Feminin;Banikani;Artisanat;Oui;Oui;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Peu important
+19;13;Masculin;Banikani;Etudiant;Oui;Non;Non;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Non;Oui;Oui;Très important
+70;30;Masculin;Banikani;Artisanat;Oui;Oui;Non;Oui;Oui;proche;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+52;52;Masculin;Banikani;Commerce;Oui;Non;Non;Oui;Oui;proche;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+48;31;Masculin;Banikani;Artisanat;Oui;Non;Non;Non;Oui;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+45;25;Feminin;Banikani;Commerce;Oui;Non;Non;Oui;Oui;proche;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+23;40;Feminin;Banikani;Etudiant;Oui;Non;Oui;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+27;3;Feminin;Banikani;Sans emploi;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+36;24;Feminin;Banikani;Commerce;Non;Non;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Non;Très important
+36;25;Feminin;Banikani;Artisanat;Oui;Oui;Oui;Non;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Non;Oui;Très important
+40;20;Feminin;Banikani;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+38;38;Masculin;Banikani;Employé;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+39;7;Feminin;Banikani;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+45;45;Feminin;Zongo-zenon;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+34;30;Masculin;Zongo-zenon;Agriculture;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+45;45;Feminin;Zongo-zenon;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+45;45;Feminin;Zongo-zenon;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+30;1;Masculin;Camp adagbe;Sans emploi;Oui;Oui;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+35;5;Masculin;Titirou;Artisanat;Oui;Oui;Non;Non;Oui;proche;Oui;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+18;4;Feminin;Titirou;Etudiant;Oui;Oui;Oui;Non;Non;aucune;Oui;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+18;17;Feminin;Titirou;Etudiant;Oui;Oui;Oui;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+56;10;Feminin;Titirou;Commerce;Oui;Oui;Non;Non;Non;aucune;Non;Bacs à ordures;Brûlage;Oui;Non;Non;Très important
+30;4;Feminin;Titirou;Commerce;Oui;Oui;Oui;Non;Non;aucune;Non;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+34;6;Feminin;Titirou;Commerce;Oui;Oui;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+33;10;Masculin;Titirou;Commerce;Oui;Oui;Oui;Non;Non;aucune;Oui;Bacs à ordures;Brûlage;Oui;Non;Oui;Très important
+50;30;Feminin;Titirou;Sans emploi;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+19;2;Masculin;Titirou;Etudiant;Oui;Oui;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+46;3;Feminin;Titirou;Commerce;Oui;Oui;Oui;Oui;Oui;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+31;5;Feminin;Titirou;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+53;10;Masculin;Titirou;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+31;20;Feminin;Titirou;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+56;30;Masculin;Titirou;Artisanat;Oui;Oui;Non;Oui;Oui;proche;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+60;3;Masculin;Titirou;Artisanat;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+65;50;Masculin;Titirou;Commerce;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+42;30;Feminin;Titirou;Commerce;Oui;Oui;Non;Oui;Oui;proche;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+18;10;Masculin;Titirou;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+37;20;Masculin;Titirou;Artisanat;Oui;Oui;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+36;4;Feminin;Titirou;Artisanat;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+36;30;Masculin;Titirou;Employé;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+50;30;Feminin;Titirou;Agriculture;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+29;5;Masculin;Titirou;Sans emploi;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+55;36;Feminin;Ladji farani;Sans emploi;Oui;Oui;Oui;Non;Oui;loin;Non;Sacs plastiques;Abando_nature;Oui;Non;Oui;Très important
+45;22;Feminin;Ladji farani;Artisanat;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+19;19;Feminin;Ladji farani;Etudiant;Oui;Oui;Non;Non;Oui;proche;Non;Fosses;Brûlage;Oui;Oui;Oui;Très important
+28;8;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Non;Oui;proche;Non;Fosses;Enterrement;Oui;Non;Oui;Très important
+58;8;Feminin;Ladji farani;Commerce;Oui;Oui;Oui;Non;Oui;loin;Non;Bacs à ordures;Dépôt_ciel_ouvert;Oui;Non;Oui;Très important
+38;15;Feminin;Ladji farani;Artisanat;Oui;Oui;Oui;Non;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Oui;Peu important
+22;3;Feminin;Banikani;Etudiant;Non;Non;Oui;Non;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Oui;Très important
+33;7;Masculin;Banikani;Employé;Non;Non;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+45;45;Masculin;Ladji farani;Artisanat;Oui;Non;Oui;Non;Oui;loin;Non;Tas en plein air;Abando_nature;Oui;Non;Non;Peu important
+40;18;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Non;Non;aucune;Non;Bacs à ordures;Brûlage;Oui;Non;Non;Très important
+25;10;Masculin;Ladji farani;Artisanat;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Dépôt_ciel_ouvert;Oui;Non;Non;Peu important
+24;24;Masculin;Ladji farani;Etudiant;Oui;Oui;Non;Non;Oui;proche;Non;Sacs plastiques;Enterrement;Oui;Oui;Non;Très important
+45;45;Feminin;Ladji farani;Commerce;Oui;Oui;Non;Non;Oui;proche;Non;Tas en plein air;Dépôt_ciel_ouvert;Oui;Non;Non;Très important
+30;10;Masculin;Ladji farani;Artisanat;Oui;Oui;Oui;Non;Oui;proche;Non;Bacs à ordures;Dépôt_ciel_ouvert;Oui;Non;Non;Très important
+27;20;Feminin;Ladji farani;Artisanat;Oui;Non;Oui;Non;Oui;proche;Non;Fosses;Dépôt_ciel_ouvert;Oui;Non;Non;Peu important
+40;35;Feminin;Ladji farani;Commerce;Oui;Oui;Oui;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+35;13;Masculin;Ladji farani;Employé;Non;Oui;Non;Non;Non;aucune;Oui;Bacs à ordures;Enterrement;Oui;Non;Oui;Très important
+42;20;Feminin;Medina;Commerce;Oui;Non;Oui;Oui;Oui;proche;Non;Sacs plastiques;Ramas_prestataire;Non;Oui;Oui;Très important
+36;36;Feminin;Medina;Commerce;Non;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Recyclage;Non;Oui;Oui;Très important
+48;25;Masculin;Medina;Commerce;Oui;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Oui;Très important
+18;2;Feminin;Medina;Artisanat;Oui;Non;Oui;Non;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Oui;Oui;Très important
+50;48;Masculin;Medina;Agriculture;Oui;Non;Non;Oui;Non;aucune;Non;Sacs plastiques;Recyclage;Oui;Non;Oui;Très important
+31;10;Masculin;Medina;Artisanat;Oui;Non;Non;Oui;Oui;proche;Non;Sacs plastiques;Recyclage;Oui;Oui;Oui;Très important
+32;32;Feminin;Medina;Commerce;Oui;Non;Non;Oui;Oui;proche;Non;Sacs plastiques;Recyclage;Non;Non;Oui;Très important
+32;32;Masculin;Medina;Employé;Oui;Non;Non;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Non;Oui;Oui;Très important
+38;20;Masculin;Medina;Sans emploi;Non;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Non;Non;Oui;Très important
+40;5;Feminin;Medina;Commerce;Non;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Recyclage;Non;Non;Non;Très important
+75;80;Masculin;Albarika;Sans emploi;Oui;Non;Non;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Oui;Oui;Très important
+45;45;Masculin;Albarika;Commerce;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+20;1;Feminin;Titirou;Artisanat;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+52;40;Feminin;Titirou;Commerce;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+34;25;Masculin;Titirou;Artisanat;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+50;50;Masculin;Titirou;Artisanat;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+32;6;Feminin;Titirou;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+28;28;Feminin;Titirou;Commerce;Oui;Non;Non;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Non;Très important
+52;40;Masculin;Titirou;Agriculture;Oui;Oui;Non;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+65;65;Feminin;Titirou;Commerce;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Non;Très important
+43;43;Feminin;Titirou;Employé;Oui;Non;Non;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Oui;Oui;Très important
+45;45;Masculin;Titirou;Commerce;Oui;Non;Oui;Oui;Non;aucune;Non;Tas en plein air;Ramas_prestataire;Oui;Oui;Oui;Très important
+28;28;Masculin;Albarika;Sans emploi;Oui;Non;Non;Oui;Oui;proche;Oui;Sacs plastiques;Ramas_prestataire;Oui;Oui;Oui;Très important
+35;35;Masculin;Albarika;Employé;Oui;Non;Non;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+52;27;Feminin;Albarika;Artisanat;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+52;52;Masculin;Albarika;Artisanat;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+45;45;Masculin;Albarika;Commerce;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+52;52;Feminin;Albarika;Commerce;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+35;35;Masculin;Tourou IV;Employé;Oui;Oui;Oui;Non;Oui;proche;Non;Bacs à ordures;Dépôt_ciel_ouvert;Oui;Non;Oui;Très important
+50;50;Masculin;Tourou IV;Artisanat;Oui;Oui;Oui;Non;Oui;proche;Non;Bacs à ordures;Dépôt_ciel_ouvert;Oui;Non;Oui;Très important
+43;16;Feminin;Tourou IV;Commerce;Oui;Oui;Oui;Non;Oui;proche;Non;Bacs à ordures;Brûlage;Oui;Non;Oui;Très important
+32;32;Feminin;Tourou IV;Agriculture;Oui;Oui;Oui;Non;Oui;loin;Oui;Sacs plastiques;Abando_nature;Oui;Non;Oui;Très important
+38;10;Masculin;Tourou IV;Employé;Oui;Oui;Oui;Non;Non;aucune;Oui;Sacs plastiques;Brûlage;Oui;Oui;Oui;Très important
+28;2;Masculin;Tourou IV;Etudiant;Oui;Non;Oui;Non;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Non;Très important
+40;40;Masculin;Tourou IV;Agriculture;Oui;Non;Oui;Non;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Oui;Très important
+45;45;Masculin;Tourou IV;Agriculture;Oui;Oui;Oui;Non;Oui;loin;Oui;Sacs plastiques;Brûlage;Oui;Non;Oui;Très important
+19;5;Feminin;Albarika;Sans emploi;Oui;Oui;Oui;Non;Non;aucune;Non;Bacs à ordures;Brûlage;Oui;Non;Non;Très important
+60;30;Masculin;Albarika;Agriculture;Oui;Oui;Oui;Non;Non;aucune;Non;Bacs à ordures;Enterrement;Oui;Non;Non;Très important
+45;10;Feminin;Albarika;Commerce;Oui;Oui;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+50;3;Masculin;Albarika;Artisanat;Oui;Oui;Oui;Oui;Oui;proche;Oui;Tas en plein air;Enterrement;Oui;Non;Oui;Très important
+20;6;Feminin;Albarika;Commerce;Oui;Oui;Non;Oui;Oui;proche;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+36;11;Feminin;Albarika;Agriculture;Oui;Oui;Oui;Non;Oui;proche;Oui;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+47;10;Feminin;Albarika;Commerce;Oui;Oui;Non;Oui;Oui;proche;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+30;20;Masculin;Albarika;Artisanat;Oui;Oui;Oui;Non;Non;aucune;Non;Bacs à ordures;Brûlage;Oui;Non;Oui;Très important
+20;15;Feminin;Albarika;Etudiant;Oui;Oui;Non;Non;Oui;proche;Oui;Bacs à ordures;Enterrement;Oui;Oui;Oui;Très important
+51;10;Feminin;Albarika;Commerce;Oui;Oui;Non;Non;Oui;proche;Oui;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+38;15;Feminin;Albarika;Artisanat;Oui;Oui;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Non;Oui;Oui;Très important
+75;5;Masculin;Albarika;Employé;Oui;Oui;Oui;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Oui;Oui;Très important
+38;20;Masculin;Albarika;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+45;5;Masculin;Amaouignon dekparou;Agriculture;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+60;40;Masculin;Amaouignon dekparou;Agriculture;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+70;70;Feminin;Amaouignon dekparou;Commerce;Oui;Oui;Oui;Non;Oui;loin;Oui;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+40;40;Masculin;Amaouignon dekparou;Agriculture;Oui;Oui;Oui;Non;Oui;loin;Oui;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+40;5;Masculin;Amaouignon dekparou;Agriculture;Oui;Oui;Oui;Non;Oui;loin;Oui;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+50;45;Masculin;Amaouignon dekparou;Agriculture;Oui;Oui;Oui;Non;Oui;loin;Oui;Bacs à ordures;Brûlage;Oui;Non;Oui;Très important
+50;50;Masculin;Amaouignon dekparou;Artisanat;Oui;Oui;Oui;Non;Non;aucune;Non;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+45;45;Masculin;Amaouignon dekparou;Agriculture;Oui;Oui;Oui;Non;Non;aucune;Oui;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+50;20;Masculin;Camp adagbe;Agriculture;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+45;5;Masculin;Amaouignon dekparou;Agriculture;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+40;20;Masculin;Amaouignon dekparou;Artisanat;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+50;20;Masculin;Amaouignon dekparou;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+38;10;Feminin;Amaouignon dekparou;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+50;50;Feminin;Gah Centre;Commerce;Oui;Oui;Oui;Oui;Oui;proche;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+60;50;Feminin;Gah Centre;Sans emploi;Oui;Oui;Oui;Non;Non;aucune;Oui;Sacs plastiques;Brûlage;Oui;Oui;Oui;Très important
+50;50;Masculin;Gah Centre;Artisanat;Oui;Oui;Non;Oui;Non;aucune;Oui;Fosses;Ramas_prestataire;Oui;Oui;Oui;Très important
+36;10;Feminin;Alaga;Sans emploi;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+34;19;Masculin;Alaga;Agriculture;Oui;Oui;Oui;Non;Oui;aucune;Oui;Bacs à ordures;Brûlage;Oui;Oui;Oui;Très important
+45;3;Feminin;Alaga;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+50;30;Masculin;Alaga;Artisanat;Oui;Oui;Oui;Non;Non;aucune;Oui;Bacs à ordures;Brûlage;Oui;Non;Oui;Très important
+45;20;Masculin;Alaga;Agriculture;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+30;30;Masculin;Alaga;Artisanat;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+37;30;Feminin;Alaga;Artisanat;Oui;Non;Non;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+70;70;Feminin;Camp adagbe;Commerce;Oui;Non;Non;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+42;42;Feminin;Guema;Sans emploi;Oui;Non;Non;Non;Oui;proche;Non;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+50;50;Feminin;Camp adagbe;Artisanat;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Non;Très important
+48;30;Masculin;Amaouignon dekparou;Employé;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+41;33;Feminin;Guema;Commerce;Oui;Oui;Oui;Non;Oui;proche;Non;Tas en plein air;Dépôt_ciel_ouvert;Oui;Non;Oui;Très important
+45;15;Feminin;Guema;Commerce;Oui;Oui;Oui;Non;Oui;loin;Non;Sacs plastiques;Abando_nature;Oui;Non;Oui;Très important
+36;36;Masculin;Guema;Agriculture;Oui;Oui;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+50;32;Feminin;Guema;Commerce;Oui;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Enterrement;Oui;Non;Oui;Très important
+37;9;Masculin;Guema;Sans emploi;Oui;Oui;Oui;Non;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Non;Très important
+35;17;Feminin;Guema;Artisanat;Oui;Oui;Oui;Non;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Non;Peu important
+21;4;Masculin;Guema;Artisanat;Oui;Non;Oui;Non;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Non;Peu important
+33;8;Masculin;Guema;Employé;Oui;Oui;Oui;Oui;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Oui;Très important
+36;15;Feminin;Amaouignon dekparou;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+31;29;Feminin;Gah Centre;Sans emploi;Oui;Non;Non;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+70;70;Masculin;Gah Centre;Agriculture;Oui;Oui;Non;Non;Oui;proche;Non;Fosses;Brûlage;Oui;Oui;Non;Très important
+53;43;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Non;Non;Oui;Très important
+44;12;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+47;47;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+44;44;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+40;19;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+26;5;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Non;Oui;Très important
+62;37;Feminin;Ladji farani;Commerce;Oui;Oui;Oui;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+36;20;Feminin;Ladji farani;Artisanat;Oui;Non;Oui;Non;Non;aucune;Non;Fosses;Enterrement;Oui;Non;Non;Très important
+35;35;Masculin;Ladji farani;Etudiant;Oui;Oui;Oui;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+61;61;Masculin;Ladji farani;Agriculture;Oui;Non;Oui;Non;Non;aucune;Oui;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+42;42;Feminin;Ladji farani;Commerce;Oui;Oui;Oui;Non;Non;aucune;Non;Sacs plastiques;Enterrement;Oui;Non;Oui;Très important
+29;9;Masculin;Ladji farani;Etudiant;Oui;Non;Oui;Non;Non;aucune;Oui;Sacs plastiques;Brûlage;Oui;Non;Oui;Très important
+26;10;Masculin;Ladji farani;Etudiant;Oui;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Non;Oui;Très important
+35;25;Masculin;Ladji farani;Artisanat;Oui;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Oui;Oui;Très important
+39;16;Masculin;Ladji farani;Agriculture;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Oui;Oui;Très important
+37;8;Masculin;Ladji farani;Artisanat;Oui;Non;Oui;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+25;25;Feminin;Ladji farani;Etudiant;Oui;Non;Oui;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+42;25;Masculin;Ladji farani;Artisanat;Oui;Non;Oui;Non;Oui;loin;Oui;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+25;25;Feminin;Ladji farani;Artisanat;Oui;Non;Oui;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+28;28;Feminin;Ladji farani;Artisanat;Oui;Non;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+32;25;Feminin;Ladji farani;Commerce;Oui;Oui;Oui;Non;Oui;loin;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+45;30;Feminin;Ladji farani;Commerce;Oui;Oui;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+32;7;Feminin;Guema;Commerce;Oui;Non;Oui;Non;Oui;proche;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Non;Très important
+28;28;Masculin;Guema;Commerce;Oui;Oui;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Non;Très important
+35;35;Feminin;Guema;Commerce;Oui;Non;Oui;Oui;Oui;loin;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+37;7;Masculin;Guema;Commerce;Oui;Oui;Oui;Non;Non;aucune;Non;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Non;Non;Très important
+29;17;Masculin;Guema;Artisanat;Oui;Oui;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+29;29;Masculin;Guema;Commerce;Oui;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Oui;Oui;Très important
+35;13;Masculin;Guema;Artisanat;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+29;3;Feminin;Amaouignon dekparou;Commerce;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+45;12;Feminin;Ladji farani;Commerce;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+38;25;Masculin;Ladji farani;Sans emploi;Oui;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Non;Oui;Très important
+40;7;Feminin;Zongo-zenon;Commerce;Oui;Oui;Oui;Non;Oui;loin;Non;Bacs à ordures;Brûlage;Oui;Non;Oui;Très important
+27;6;Masculin;Amaouignon dekparou;Etudiant;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+42;22;Masculin;Amaouignon dekparou;Employé;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+32;12;Feminin;Amaouignon dekparou;Artisanat;Oui;Oui;Oui;Non;Oui;proche;Non;Sacs plastiques;Brûlage;Oui;Non;Non;Peu important
+23;3;Masculin;Amaouignon dekparou;Etudiant;Oui;Oui;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+43;43;Feminin;Amaouignon dekparou;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+38;38;Feminin;Amaouignon dekparou;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+33;33;Masculin;Amaouignon dekparou;Agriculture;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+36;12;Feminin;Amaouignon dekparou;Artisanat;Oui;Oui;Oui;Non;Oui;proche;Non;Tas en plein air;Abando_nature;Oui;Non;Oui;Peu important
+26;3;Masculin;Amaouignon dekparou;Etudiant;Oui;Oui;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+28;24;Feminin;Amaouignon dekparou;Sans emploi;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+47;8;Masculin;Amaouignon dekparou;Artisanat;Oui;Oui;Oui;Non;Oui;proche;Non;Fosses;Dépôt_ciel_ouvert;Oui;Oui;Non;Très important
+30;10;Feminin;Banikani;Commerce;Oui;Oui;Non;Non;Non;aucune;Non;Tas en plein air;Ramas_prestataire;Oui;Oui;Non;Très important
+40;40;Feminin;Banikani;Commerce;Oui;Non;Non;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+47;33;Feminin;Banikani;Commerce;Oui;Oui;Oui;Non;Oui;proche;Non;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+27;20;Masculin;Banikani;Artisanat;Oui;Oui;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+31;6;Masculin;Banikani;Artisanat;Oui;Oui;Oui;Non;Non;aucune;Oui;Bacs à ordures;Brûlage;Oui;Oui;Non;Très important
+76;45;Masculin;Banikani;Artisanat;Oui;Oui;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Non;Très important
+64;39;Feminin;Banikani;Commerce;Oui;Oui;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+34;34;Masculin;Banikani;Employé;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+27;3;Masculin;Banikani;Commerce;Oui;Oui;Oui;Non;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Oui;Oui;Très important
+40;34;Feminin;Banikani;Commerce;Oui;Oui;Non;Non;Non;aucune;Non;Sacs plastiques;Abando_nature;Oui;Non;Oui;Très important
+62;50;Masculin;Banikani;Employé;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+48;10;Masculin;Banikani;Artisanat;Oui;Oui;Non;Non;Non;aucune;Non;Sacs plastiques;Abando_nature;Oui;Non;Oui;Très important
+35;13;Masculin;Banikani;Employé;Oui;Oui;Oui;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+54;20;Masculin;Banikani;Artisanat;Oui;Oui;Oui;Oui;Oui;loin;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Non;Très important
+50;22;Masculin;Banikani;Employé;Non;Non;Oui;Non;Oui;loin;Non;Sacs plastiques;Brûlage;Oui;Non;Oui;Très important
+60;35;Masculin;Banikani;Artisanat;Oui;Oui;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Non;Peu important
+45;20;Feminin;Banikani;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+32;7;Feminin;Banikani;Artisanat;Oui;Non;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+44;5;Masculin;Banikani;Commerce;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+53;18;Masculin;Banikani;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+26;7;Feminin;Banikani;Employé;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Non;Très important
+38;15;Feminin;Banikani;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+33;4;Masculin;Banikani;Etudiant;Non;Oui;Non;Non;Oui;loin;Oui;Sacs plastiques;Dépôt_ciel_ouvert;Oui;Oui;Non;Très important
+26;6;Masculin;Banikani;Etudiant;Oui;Oui;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+26;8;Masculin;Banikani;Commerce;Oui;Oui;Oui;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+42;10;Feminin;Banikani;Commerce;Oui;Non;Non;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Non;Très important
+65;50;Masculin;Banikani;Artisanat;Oui;Oui;Non;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+40;40;Feminin;Banikani;Commerce;Oui;Non;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Oui;Non;Très important
+70;50;Feminin;Banikani;Commerce;Oui;Non;Non;Oui;Oui;proche;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+30;10;Feminin;Banikani;Commerce;Oui;Non;Non;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Oui;Oui;Très important
+54;40;Feminin;Banikani;Commerce;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Non;Très important
+56;56;Feminin;Banikani;Commerce;Oui;Non;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Non;Très important
+42;42;Masculin;Banikani;Artisanat;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+48;48;Masculin;Banikani;Artisanat;Oui;Non;Non;Non;Oui;proche;Oui;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+24;25;Feminin;Banikani;Etudiant;Oui;Non;Oui;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+39;39;Masculin;Banikani;Commerce;Oui;Non;Non;Oui;Oui;proche;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+28;28;Masculin;Banikani;Agriculture;Oui;Non;Non;Oui;Non;aucune;Non;Bacs à ordures;Ramas_prestataire;Oui;Oui;Oui;Très important
+38;30;Masculin;Banikani;Artisanat;Oui;Non;Oui;Non;Oui;loin;Non;Tas en plein air;Brûlage;Oui;Oui;Non;Très important
+35;5;Feminin;Banikani;Artisanat;Oui;Non;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+42;9;Masculin;Banikani;Employé;Oui;Non;Oui;Non;Non;aucune;Non;Tas en plein air;Brûlage;Oui;Oui;Oui;Très important
+32;15;Masculin;Banikani;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+52;27;Masculin;Banikani;Artisanat;Oui;Oui;Oui;Non;Oui;loin;Oui;Sacs plastiques;Brûlage;Oui;Non;Oui;Très important
+42;35;Masculin;Banikani;Employé;Oui;Oui;Oui;Non;Non;aucune;Non;Fosses;Enterrement;Oui;Non;Non;Très important
+58;32;Masculin;Banikani;Artisanat;Oui;Non;Oui;Oui;Non;aucune;Oui;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+40;22;Masculin;Banikani;Artisanat;Oui;Oui;Oui;Non;Oui;proche;Non;Tas en plein air;Brûlage;Oui;Non;Oui;Très important
+32;29;Feminin;Banikani;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+36;10;Feminin;Banikani;Artisanat;Oui;Oui;Oui;Non;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Non;Non;Très important
+24;24;Feminin;Banikani;Artisanat;Non;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Enterrement;Oui;Non;Oui;Très important
+27;27;Feminin;Banikani;Commerce;Oui;Non;Non;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+33;25;Feminin;Banikani;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Oui;Bacs à ordures;Ramas_prestataire;Oui;Non;Oui;Très important
+38;3;Feminin;Banikani;Commerce;Oui;Oui;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+35;21;Feminin;Banikani;Artisanat;Oui;Oui;Oui;Oui;Non;aucune;Non;Sacs plastiques;Ramas_prestataire;Oui;Non;Oui;Très important
+40;30;Feminin;Banikani;Commerce;Oui;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Abando_nature;Oui;Non;Oui;Très important
+26;6;Feminin;Ladji farani;Etudiant;Oui;Non;Oui;Non;Non;aucune;Non;Sacs plastiques;Brûlage;Oui;Non;Oui;Très important
+40;7;Feminin;Zongo-zenon;Commerce;Oui;Oui;Oui;Non;Oui;loin;Non;Bacs à ordures;Brûlage;Oui;Non;Oui;Très important
